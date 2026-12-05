@@ -1,1 +1,1 @@
-functions-humidity-suitable-evaluation.trycloudflare.com
+collector-receptor-ran-arizona.trycloudflare.com
